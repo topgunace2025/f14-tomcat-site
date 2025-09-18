@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>F-14 Tomcat - Top Gun Fighter</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+  <!-- Header Section -->
+  <header class="bg-blue-900 py-4">
+    <nav class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">F-14 Tomcat</h1>
+      <ul class="flex space-x-6">
+        <li><a href="#home" class="hover:text-blue-400">Home</a></li>
+        <li><a href="#specifications" class="hover:text-blue-400">Specifications</a></li>
+        <li><a href="#gallery" class="hover:text-blue-400">Gallery</a></li>
+        <li><a href="#history" class="hover:text-blue-400">History</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative h-screen flex items-center justify-center">
+    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/3/37/F-14_Tomcat_VF-124.jpg')"></div>
+    <div class="relative z-10 text-center">
+      <h2 class="text-5xl font-bold mb-4">F-14 Tomcat: The Top Gun Legend</h2>
+      <p class="text-xl mb-6">Experience the power and legacy of the iconic fighter jet.</p>
+      <a href="#specifications" class="bg-blue-600 hover:bg-blue-700 text-white py-2 px-6 rounded-full">Learn More</a>
+    </div>
+    <div class="absolute inset-0 bg-black opacity-50"></div>
+  </section>
+
+  <!-- Specifications Section -->
+  <section id="specifications" class="py-16">
+    <div class="container mx-auto">
+      <h2 class="text-4xl font-bold text-center mb-12">F-14 Tomcat Specifications</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-gray-800 p-6 rounded-lg">
+          <h3 class="text-2xl font-semibold mb-4">Performance</h3>
+          <ul class="list-disc list-inside space-y-2">
+            <li>Max Speed: Mach 2.34 (1,544 mph)</li>
+            <li>Range: 1,840 miles</li>
+            <li>Service Ceiling: 50,000+ ft</li>
+            <li>Thrust: 2 × 20,900 lbf (with afterburner)</li>
+          </ul>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg">
+          <h3 class="text-2xl font-semibold mb-4">Design</h3>
+          <ul class="list-disc list-inside space-y-2">
+            <li>Wingspan: 64 ft (swept), 38 ft (unswept)</li>
+            <li>Length: 62 ft 9 in</li>
+            <li>Weight: 43,735 lb (empty)</li>
+            <li>Crew: 2 (pilot and radar intercept officer)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="py-16 bg-gray-700">
+    <div class="container mx-auto">
+      <h2 class="text-4xl font-bold text-center mb-12">F-14 Tomcat Gallery</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="relative group">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/F-14_Tomcat_VF-11.jpg" alt="F-14 Tomcat on aircraft carrier deck" class="w-full h-64 object-cover rounded-lg">
+          <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-opacity duration-300 flex items-center justify-center">
+            <p class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">F-14 Tomcat VF-11 landing on carrier</p>
+          </div>
+        </div>
+        <div class="relative group">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/F-14A_Tomcat_over_Iraq_during_Southern_Watch.jpg" alt="F-14 Tomcat flying over Iraqi desert" class="w-full h-64 object-cover rounded-lg">
+          <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-opacity duration-300 flex items-center justify-center">
+            <p class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">F-14A Tomcat over Iraq during Southern Watch</p>
+          </div>
+        </div>
+        <div class="relative group">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/37/F-14_Tomcat_VF-124.jpg" alt="F-14 Tomcat in flight over fields" class="w-full h-64 object-cover rounded-lg">
+          <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-opacity duration-300 flex items-center justify-center">
+            <p class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">F-14 Tomcat VF-124 in flight</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- History Section -->
+  <section id="history" class="py-16 bg-gray-800">
+    <div class="container mx-auto">
+      <h2 class="text-4xl font-bold text-center mb-12">History of the F-14 Tomcat</h2>
+      <p class="text-lg mb-6">The Grumman F-14 Tomcat, introduced in 1974, was a supersonic, twin-engine, variable-sweep wing fighter designed for the U.S. Navy. Known for its role in the Top Gun films, it became a cultural icon while serving as a cornerstone of naval aviation. The F-14 was equipped with the advanced AWG-9 radar and could carry AIM-54 Phoenix missiles, making it a formidable air superiority fighter.</p>
+      <p class="text-lg">Used extensively during the Cold War, the F-14 saw combat in conflicts like the Gulf of Sidra and Iraq. It was retired in 2006, replaced by the F/A-18 Hornet, but its legacy lives on in popular culture and aviation history.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 py-4 text-center">
+    <p>&copy; 2025 F-14 Tomcat Fan Site. All rights reserved.</p>
+  </footer>
+
+  <!-- Smooth Scroll Script -->
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
